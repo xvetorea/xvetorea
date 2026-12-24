@@ -1,16 +1,33 @@
-## Hi there 👋
+# Olá, eu sou a Vitória Campos 👋
 
-<!--
-**xvetorea/xvetorea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enfermeira | Saúde Digital | Análise e Desenvolvimento de Sistemas (ADS)**  
+📍 São Paulo, Brasil  
+🌐 Portfólio: https://xvetorea.github.io/
 
-Here are some ideas to get you started:
+Uno enfermagem e tecnologia para criar soluções digitais para a Atenção Primária à Saúde (APS/UBS), com foco em cuidado, vigilância e experiência de quem usa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos em destaque
+
+### 🤰 [Meu Pré-Natal](https://github.com/xvetorea/Meu-Pre-Natal)
+Aplicativo de acompanhamento do pré-natal para gestantes e equipes de enfermagem: idade gestacional, consultas, exames, vacinas, desenvolvimento do bebê e sinais de alerta.
+
+▶️ **Ao vivo:** https://xvetorea.github.io/Meu-Pre-Natal/
+
+### 🫁 [TB-em-Dia](https://github.com/xvetorea/TB-em-Dia)
+Aplicativo de monitoramento do tratamento da tuberculose na Atenção Primária à Saúde, com acompanhamento de TDO, exames, consultas e vigilância.
+
+### 💙 [Portfólio](https://github.com/xvetorea/xvetorea.github.io)
+Site pessoal com minha trajetória, projetos e atuação em enfermagem, saúde digital e TI.
+
+▶️ **Ao vivo:** https://xvetorea.github.io/
+
+## 🛠️ Skills
+
+- **Linguagens e web:** JavaScript, HTML, CSS
+- **Saúde digital:** produtos para APS/UBS, pré-natal, tuberculose, vigilância em saúde
+- **IA e automação:** uso de inteligência artificial e automação para acelerar desenvolvimento, documentação e processos
+- **Boas práticas:** segurança no GitHub (secret scanning, Dependabot, CodeQL), acessibilidade e design centrado no cuidado
+
+## 💬 Vamos conversar?
+
+Veja meu portfólio: https://xvetorea.github.io/

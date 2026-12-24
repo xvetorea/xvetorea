@@ -16,6 +16,11 @@ Aplicativo de acompanhamento do pré-natal para gestantes e equipes de enfermage
 ### 🫁 [TB-em-Dia](https://github.com/xvetorea/TB-em-Dia)
 Aplicativo de monitoramento do tratamento da tuberculose na Atenção Primária à Saúde, com acompanhamento de TDO, exames, consultas e vigilância.
 
+### 🗓️ [Escala-Enfermagem](https://github.com/xvetorea/Escala-Enfermagem)
+Gerador de escalas de enfermagem: monte equipes e veja plantões 12x36, 5x2, 6x1 e folgas em um calendário colorido, sem cadastro e com dados no navegador.
+
+▶️ **Ao vivo:** https://xvetorea.github.io/Escala-Enfermagem/
+
 ### 💙 [Portfólio](https://github.com/xvetorea/xvetorea.github.io)
 Site pessoal com minha trajetória, projetos e atuação em enfermagem, saúde digital e TI.
 
@@ -24,7 +29,7 @@ Site pessoal com minha trajetória, projetos e atuação em enfermagem, saúde d
 ## 🛠️ Skills
 
 - **Linguagens e web:** JavaScript, HTML, CSS
-- **Saúde digital:** produtos para APS/UBS, pré-natal, tuberculose, vigilância em saúde
+- **Saúde digital:** produtos para APS/UBS, pré-natal, tuberculose, escalas de enfermagem, vigilância em saúde
 - **IA e automação:** uso de inteligência artificial e automação para acelerar desenvolvimento, documentação e processos
 - **Boas práticas:** segurança no GitHub (secret scanning, Dependabot, CodeQL), acessibilidade e design centrado no cuidado
 
